@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1780147427" />
+    <testcase name="fifo_tb" classname="fifo_tb" file="/mnt/c/Cocotb/Cocotb_verif/fifo_tb.py" lineno="11" time="0.057344675064086914" sim_time_ns="9430.0" ratio_time="164444.21368612305" />
+  </testsuite>
+</testsuites>
